@@ -52,3 +52,5 @@ facts.
 The structure of the app, the `/data` store, the command queue and budget,
 and the handler wiring follow an integration of the same author, under the
 Apache License 2.0 of this repository.
+
+HDFury and its logo are trademarks of HDfury.com. This integration is unofficial and is not affiliated with, endorsed or sponsored by HDfury.com.

@@ -119,3 +119,5 @@ and the time of the last read. Nothing leaves your local network.
 - The relay of the box is deliberately not offered (it may drive a device
   plugged into it).
 - Never tested with a real box: real answers may differ.
+
+HDFury and its logo are trademarks of HDfury.com. This integration is unofficial and is not affiliated with, endorsed or sponsored by HDfury.com.

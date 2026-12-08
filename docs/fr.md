@@ -124,3 +124,5 @@ lecture. Rien ne sort de votre réseau local.
 - Le relais du boîtier n'est volontairement pas proposé (il peut commander un
   appareil branché dessus).
 - Jamais testé avec un vrai boîtier : les réponses réelles peuvent différer.
+
+HDFury et son logo sont des marques de HDfury.com. Cette intégration est non officielle, sans lien avec HDfury.com ni approuvée par HDfury.com.

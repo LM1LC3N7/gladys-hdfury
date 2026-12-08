@@ -163,3 +163,4 @@ up to date at the end of every milestone.
   (`_http._tcp`, used by Home Assistant's zeroconf), but the manifest asks
   for no network capture; the addresses are typed.
 - Store category `multimedia`.
+- 2026-12-08 — Logo: permitted; https://hdfury.com/ header logo (wp-content/uploads/2026/11/HDF_Logo_Black-Purple.png, 150x60, the only size the site offers, copied as is to assets/logo.png); https://hdfury.com/terms-and-conditions-of-use-and-sale/ read: no logo clause; holder read in the footer: © HDfury.com.
